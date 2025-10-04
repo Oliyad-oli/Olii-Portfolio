@@ -1,0 +1,427 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+    
+}
+header{
+    background-image: ;
+    background-attachment: fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.links{
+    height: 100vh;
+    width: 100%;
+    
+    background-size: cover;
+    background-position: center;
+    background-image: url(imags/airphone.jpg);
+    background-attachment: fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 45px;
+    padding-left: 8%;
+    padding-right: 8%;
+}
+
+    
+
+.logo{
+    color: goldenrod;
+    font-size: 20px;
+    letter-spacing: 4px;
+    cursor: pointer;
+
+}
+span{
+    color: #f9004d;
+
+}
+nav ul li {
+    list-style-type: none;
+    display: inline-block;
+    padding: 8px 10px;
+}
+nav ul li a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: capitalize;
+
+}
+nav ul li a:hover{
+    color: #f9004d; 
+    transition: .4s;
+
+}
+.btn{
+    background-color: #f9004d;
+    color: white;
+    text-decoration: none;
+    border: 2pt solid transparent;
+    font-weight: bold;
+    padding: 10px 25px;
+    border-radius: 20px;
+    border: 1px;
+
+}
+.btn:hover{
+    transform: scale(1,2);
+}
+ 
+.content{
+    position: absolute;
+    top: 50%;
+    left: 20%;
+    transform: translateY(-20%);
+    color: black;
+
+}
+h1{
+    color: goldenrod;
+    margin: 20px 0px 20px;
+    font-size: 45px;
+}
+h3{
+    color: grey;
+    margin: 25px;
+    font-size: 25px;
+    
+}
+h4{
+    color: #fcfcfc;
+    margin: 2px;
+    font-size: 30px;
+}
+.newsletter form{
+    width: 380px;
+    max-width: 100%;
+    position: relative;
+
+}
+.newsletter form input:first-child{
+    display: inline-block;
+    width: 100%;
+    padding: 14px 130px 14px 15px;
+    border: 2px solid #f9004d;
+    outline: none;
+    border-radius: 30px;
+}
+.newsletter form input:last-child{
+    display: inline-block;
+    position: absolute;
+    width: 50%;
+    padding: 10px 30px;
+    border: 2px solid #f9004d;
+    outline: none;
+    border-radius: 30px;
+    color: white;
+    background-color: #f9004d;
+    box-shadow: 0px 0px 5px #000,0px 0px 15px #858585;
+    top: 6px;
+    right: 6px;
+
+
+
+
+
+}
+.about{
+    width: 100%;
+    padding: 100px px;
+}
+.abme{
+    color: goldenrod;
+    border: dashed gold 50px ;
+    border-radius: 6000px;
+    border-width: 100px ;
+    border-bottom-color: green;
+    border-bottom-style: ridge ;
+    border-top-style: inset;
+    border-left-style: inherit;
+    border-right-style: inherit;
+
+    
+}
+.about img{
+    height: auto;
+    width: 430px;
+    background-image: url(imags/cptrs.jpg);
+    background-attachment: fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.about-text{
+    width: 550px;
+    background-image: u;
+    background-attachment: fixed;
+    
+    background-repeat: no-repeat;
+
+}
+.main{
+    width: 1130px;
+    max-width: 95%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-image: url(imags/olidan.jpg);
+    background-size: cover;
+    background-position: center;
+    background-image: url(imags/olii.jpg);
+    background-attachment: fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.about-text h2{
+    color: white;
+    font-size: 75px;
+    text-transform: capitalize;
+    margin-bottom: 20px;
+
+}
+.about-text h5{
+    color: white;
+    letter-spacing: 2px;
+    font-size: 22px;
+    margin-bottom: 25px;
+    text-transform: capitalize;
+}
+.about-text p{
+    color: #fcfcfc;
+    letter-spacing: 1px;
+    line-height: 28px;
+    font-size: 18px;
+    margin-bottom: 45px;
+}
+.p .abme{
+    color: green;
+}
+button{
+    background-color: #f9004d;
+    color: white;
+    border: 2px solid transparent;
+    font-weight: bold;
+    padding: 13px 30px;
+    border-radius: 30px;
+    transition: .4s;
+}
+button:hover{
+    background-color: transparent;
+    border: 2px;
+    cursor: pointer;
+
+}
+.service{
+    background: #101010;
+    width: 100%;
+    padding: 100px 0px;
+    background-image: url(imags/airphone.jpg);
+    background-attachment: fixed;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+}
+.title h2{
+    color: white;
+    font-size: 75px;
+    width: 1130px;
+    margin: 30px;
+    text-align: center;
+}
+.box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 400px;
+}
+.card{
+    height: 365px;
+    width: 335px;
+    padding: 20px 35px ;
+    background: #191919;
+    border-radius:20px;
+    margin: 15px;
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+}
+.card i{
+    font-size: 50px;
+    display: block;
+    text-align: center;
+    margin: 25px 0px;
+    color: #f9004d;
+
+}
+h5{
+    color: white;
+    font-size: 23px;
+    margin-bottom: 15px;
+
+}
+.pra p{
+    color: #fcfcfc;
+    font-size: 16px;
+    line-height: 27px;
+    margin-bottom: 25px;
+}
+
+.card .button{
+    background-color: #f9004d;
+    color: white;
+    text-decoration: none;
+    border: 2px solid transparent;
+    font-weight: bold;
+    padding: 9px 22px;
+    border-radius: 30px;
+    
+
+}
+.card .button:hover{
+    background-color: transparent;
+    border: 2px solid #f9004d;
+    cursor: pointer;
+    
+
+}
+.contact-me{
+    width: 100%;
+    height: 290px;
+    background-color: #191919;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+
+}
+.contact-me p{
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+.contact-me .button-two{
+    background-color: #f9004d;
+    color: white;
+    text-decoration: none;
+    border: 2px solid transparent;
+    font-weight: bold;
+    padding: 9px 22px;
+    border-radius: 30px;
+    transition: .4s;
+
+}
+.contact-me .button-two:hover{
+    background-color: transparent;
+    border: 2px solid #f9004d;
+    cursor: pointer;
+
+}
+footer{
+    position: relative;
+    width: 100%;
+    height: 400px;
+    background: goldenrod;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-image: url(border.png) 50% round;
+    border: 10px solid transparent;
+}
+footer p:nth-child(1){
+    font-size: 30px;
+    color: white;
+    margin-bottom: 20px;
+    font-weight: bold;
+
+
+}
+footer p:nth-child(2){
+    color: white;
+    font-size: 17px;
+    width: 500px;
+    text-align: center;
+    line-height: 26px;
+}
+.social{
+    display: flex;
+
+}
+.social a{
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f9004d;
+    border-radius: 50%;
+    margin: 22px 10px;
+    color: white;
+    text-decoration: none;
+}
+.social a:hover{
+    transform: scale(1.3);
+    transition: .3s;
+}
+.end{
+    position: absolute;
+    color: #f9004d;
+    bottom: 35px;
+    font-size: 14px;
+}
+
+/* Base styles for mobile devices */
+body {
+    font-size: 16px;
+    padding: 10px;
+}
+.opacity{
+    opacity: 50;
+}
+
+/* Styles for tablets */
+@media (min-width: 600px) {
+
+    body {
+        font-size: 18px;
+        padding: 20px;
+    }
+}
+
+/* Styles for desktops */
+@media (min-width: 900px) {
+    body {
+        font-size: 20px;
+        padding: 30px;
+    }
+}
+.container {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.item {
+    flex: 1 1 100%; /* Full width on mobile */
+}
+
+@media (min-width: 600px) {
+    .item {
+        flex: 1 1 48%; /* Two items per row on tablets */
+    }
+}
+
+@media (min-width: 900px) {
+    .item {
+        flex: 1 1 30%; /* Three items per row on desktops */
+    }
+}

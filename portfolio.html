@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html>
+    <header>
+
+        <script>
+            var backbtn=document.querySelector(".backbtn");
+            window.addEventListener("scroll",function()
+            {
+                if (this.pageYOffset > 100){
+                    backbtn.classList.add("active");
+
+                } else{
+                    backbtn.classList.remove("active");
+                }
+            }
+        );
+        backbtn.addEventListener("click",function(){
+            window.scrollTo({
+                top:0;
+                behavior:"smooth"
+
+            })
+        })
+
+
+
+        </script>
+
+        <meta name="author" content="Oliyaad Dandena">
+        <meta http-equiv="refresh">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+        </head>
+
+        <body>
+
+            
+        </body>
+        </html>
+        <title>porfolio website</title>
+        <link rel="stylesheet" type="text/css" href="porfolio.css">
+    </header>
+    <body>   
+
+
+        <div class="links">
+            <nav>
+                <h2 class="logo" id="home">               
+                    <img src="imags/olii.jpg"  alt="" height="50" width="45"
+                     style= 
+                     "opacity: 0.5;
+                     border-radius: 50;
+                     "
+
+                    >
+ WEB<span>DEV</span> </h2>
+                <ul>
+                    <li > <a href="#home">Home</a> </li>
+                    <li><a href="#about me">About me</a></li>
+                    <li><a href="#service">Service</a></li>
+                    <li><a href="#contact">Contact us</a> </li>
+                    
+                </ul>
+                <a href="g" class="btn">subscribe</a>
+            </nav>
+            <div class="content">
+                <h4>Hello my name is</h4>
+                <h1>OLIYAAD <span>DANDENA</span>
+                </h1>
+                <h3>web developer <span>& designer</span>  </h3>
+                <div class="newsletter">
+                    <form>
+                        <input type="email" id="mail" placeholder="Enter your email">
+                        <input type="submit" name="submit" value="Lets start">
+                    </form>
+                </div>
+            </div>
+        </div>
+        <section class="about">
+            <div class="main">
+                <div class="about-text">
+                    <h2 id="about me" class="abmee" style="color: tomato; text-align: center;">About Me</h2>
+                    <h4 style="color: black; text-align: center;">software developer</h4>
+                    <p class="abme" style="text-align: center; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; font-size:large;"> 
+                        i am oliyaad dandena and i am software engineer student at harmaya university i am web developer
+                        if you want the website for your company,for your bussiness,for your school,for your media and for anything 
+                        please contact me i can do best best website whith the animation thank you!!!!!
+
+                       </p>
+                       <!--<button type="button">Let's Talk</button>--> 
+                       
+                </div>
+            </div>
+        </section>
+
+
+
+
+
+        <div class="service">
+            <div class="title">
+                <h2 id="service">our services</h2></div>
+            <div class="box">
+
+                <div class="card">
+                    <i class="fas fas-bars"></i>
+                    <h5>web development</h5>
+                    <div class="pra">
+                        <p> every website built with  two primarly goals: Firstly, it needs to work across all devices . 
+                            secondly, it needs to be fast as possible</p>
+                            <p style="text-align: center;"><a class="button" href="#">Read more</a>
+                            </p>
+                    </div>
+                </div>
+                <div class="card">
+                    <i class="fas fas-bars"></i>
+                    <h5>Graphic Design</h5>
+                    <div class="pra">
+                        <p> 
+Graphic design enhances user experience by creating intuitive interfaces and cohesive branding. 
+It helps present complex information through infographics and engaging visuals. 
+Effective design attracts users and builds trust in your project. <p style="text-align: center;"><a class="button" href="#">Read more</a>
+                            </p>
+                    </div>
+                </div>
+                <div class="card">
+                    <i class="fas fas-bars"></i>
+                    <h5>Other projects</h5>
+                    <div class="pra">
+                        <p> Empower your projects with seamless integration: PHP for robust user management, MySQL for reliable data storage,
+                             and Python for insightful analysis.. 
+                             Transform your ideas into impactful solutions today <p style="text-align: center;"><a class="button" href="#">Read more</a>
+                            </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <div class="contact-me" id="">
+            <p >let me get you a beautiful website</p>
+            <a class="button-two" href="#">Hire me</a>
+
+
+        </div> 
+        <footer>
+            <p>oliyaad dandena</p>
+            <p style="" id="contact"> please contact me if you want the website for your company </p>
+            <div class="social">
+                <a href="#">FB</a>
+                <a href="#">TG</a>
+                <a href="#">Gmail</a>
+
+            </div>
+            <p class="end">&copy; Oliyaad Dandena</p>
+        </footer>
+        <script src="portfolio.js"></script>
+    </body>
+</html>
